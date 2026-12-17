@@ -17,55 +17,94 @@ My research focuses on agentic RL and LLM post-training, aiming to build LLM age
 
 <p class="selected-pubs__intro">Selected first-author papers. See <a href="https://scholar.google.com/citations?user=3PExFM8AAAAJ">Google Scholar</a> for the full publication list.</p>
 
-<div class="selected-pubs">
+<div class="selected-pub__media">
 
-<!-- VAPA -->
-<!--
-  <article class="selected-pub">
+  <div class="selected-pub__badge">
+    ICLR 2027
+  </div>
 
-    <div class="selected-pub__media">
-      <div class="selected-pub__badge">
-        Under Review
-      </div>
-      <a class="selected-pub__figure"
-         href="{{ '/images/VAPA.png' | relative_url }}"
-         target="_blank" rel="noopener"
-         aria-label="Open full-size VAPA framework image">
-        <div class="selected-pub__thumbnail">
-          <img src="{{ '/images/VAPA.png' | relative_url }}"
-               alt="VAPA: verifier rewards, same-state replay, and two-level credit assignment"
-               loading="lazy" decoding="async">
-        </div>
-      </a>
+  <a
+    class="selected-pub__figure"
+    href="{{ '/images/VAPA.png' | relative_url }}"
+    target="_blank"
+    rel="noopener"
+    aria-label="Open full-size VAPA framework image"
+  >
+    <div class="selected-pub__thumbnail">
+      <img
+        src="{{ '/images/VAPA.png' | relative_url }}"
+        alt="Overview of the VAPA framework"
+      >
     </div>
+  </a>
 
-    <div class="selected-pub__content">
+</div>
 
-      <div class="selected-pub__title">
-        Where Credit Lands: Verifiable Step Credit for Bounded-Memory EHR Agents
-      </div>
+<div class="selected-pub__content">
 
-      <div class="selected-pub__links">
+  <div class="selected-pub__title">
+    Where Credit Lands: Verifiable Step Credit for Bounded-Memory EHR Agents
+  </div>
 
+  <div class="selected-pub__authors">
+    <strong>C. Chen</strong>,
+    ..., and Z. Yao
+  </div>
 
-        <a
-          href="https://openreview.net/forum?id=Qm9lrLBdxp"
-          target="_blank"
-          rel="noopener"
-          aria-label="View the VAPA paper on OpenReview"
-        >
-          <img
-            src="https://img.shields.io/badge/OpenReview-8C1B13"
-            alt="OpenReview"
-          >
-        </a>
+  <div class="selected-pub__venue">
+    <em>ICLR 2027 · Poster.</em>
+  </div>
 
-      </div>
+  <div class="selected-pub__links">
+    <a
+      href="https://openreview.net/forum?id=Qm9lrLBdxp"
+      target="_blank"
+      rel="noopener"
+      aria-label="VAPA OpenReview"
+    >
+      <img
+        src="https://img.shields.io/badge/OpenReview-8C1B13"
+        alt="OpenReview"
+      >
+    </a>
+    <!-- TODO: uncomment and fill in when available
+    <a
+      href="https://arxiv.org/abs/XXXX.XXXXX"
+      target="_blank"
+      rel="noopener"
+      aria-label="VAPA arXiv"
+    >
+      <img
+        src="https://img.shields.io/badge/arXiv-b31b1b.svg?logo=arXiv"
+        alt="arXiv"
+      >
+    </a>
+    <a
+      href="https://github.com/ChenC2002/VAPA"
+      target="_blank"
+      rel="noopener"
+      aria-label="VAPA GitHub repository"
+    >
+      <img
+        src="https://img.shields.io/badge/GitHub-Code-181717?logo=github&logoColor=white"
+        alt="Code"
+      >
+    </a>
+    <a
+      href="https://chenc2002.github.io/VAPA/demo/"
+      target="_blank"
+      rel="noopener"
+      aria-label="VAPA interactive demo"
+    >
+      <img
+        src="https://img.shields.io/badge/Demo-007EC6"
+        alt="Demo"
+      >
+    </a>
+    -->
+  </div>
 
-    </div>
-
-  </article>
--->
+</div>
 
   <!-- =====================================================
        BAR
@@ -242,6 +281,7 @@ My research focuses on agentic RL and LLM post-training, aiming to build LLM age
 
 ## News
 
+- **Dec 2026:** My paper has been accepted by ICLR 2027, see you in San Francisco!
 - **Sep 2026:** My paper has been accepted by NeurIPS 2026, see you in Sydney!
 - **Aug 2026:** My paper has been accepted by EMNLP 2026 Main Conference.
 - **Feb 2025:** My paper has been accepted for publication in Knowledge-Based Systems.
