@@ -48,7 +48,7 @@ My research focuses on agentic RL and LLM post-training, aiming to build LLM age
 
   <div class="selected-pub__authors">
     <strong>C. Chen</strong>,
-    ..., and Z. Yao
+    A. H. Moghaddam, M. Liu, M. T. Thai, and Z. Yao
   </div>
 
   <div class="selected-pub__venue">
@@ -105,6 +105,7 @@ My research focuses on agentic RL and LLM post-training, aiming to build LLM age
   </div>
 
 </div>
+
 
 <div class="selected-pub__media">
 
@@ -181,6 +182,7 @@ My research focuses on agentic RL and LLM post-training, aiming to build LLM age
   </div>
 
 </div>
+
 
 <div class="selected-pub__media">
 
