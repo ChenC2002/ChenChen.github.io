@@ -106,175 +106,155 @@ My research focuses on agentic RL and LLM post-training, aiming to build LLM age
 
 </div>
 
-  <!-- =====================================================
-       BAR
-       ===================================================== -->
-  <article class="selected-pub">
+<div class="selected-pub__media">
 
-    <div class="selected-pub__media">
+  <div class="selected-pub__badge">
+    NeurIPS 2026
+  </div>
 
-      <div class="selected-pub__badge">
-        NeurIPS 2026
-      </div>
-
-      <a
-        class="selected-pub__figure"
-        href="{{ '/images/NeurIPS Poster.png' | relative_url }}"
-        target="_blank"
-        rel="noopener"
-        aria-label="Open full-size BAR framework image"
+  <a
+    class="selected-pub__figure"
+    href="{{ '/images/NeurIPS Poster.png' | relative_url }}"
+    target="_blank"
+    rel="noopener"
+    aria-label="Open full-size BAR framework image"
+  >
+    <div class="selected-pub__thumbnail">
+      <img
+        src="{{ '/images/NeurIPS Poster.png' | relative_url }}"
+        alt="Overview of the BAR framework"
       >
-        <div class="selected-pub__thumbnail">
-          <img
-            src="{{ '/images/NeurIPS Poster.png' | relative_url }}"
-            alt="Overview of the BAR framework"
-          >
-        </div>
-      </a>
-
     </div>
+  </a>
 
-    <div class="selected-pub__content">
+</div>
 
-      <div class="selected-pub__title">
-        Cite What You Explore: Budget-Aware LLM Reasoning over Medical KGs with Verifiable Evidence
-      </div>
+<div class="selected-pub__content">
 
-      <div class="selected-pub__authors">
-        <strong>C. Chen</strong>,
-        D. Wang, M. Liu, and Z. Yao
-      </div>
+  <div class="selected-pub__title">
+    Cite What You Explore: Budget-Aware LLM Reasoning over Medical KGs with Verifiable Evidence
+  </div>
 
-      <div class="selected-pub__venue">
-        <em>NeurIPS 2026 · Poster.</em>
-      </div>
+  <div class="selected-pub__authors">
+    <strong>C. Chen</strong>,
+    D. Wang, M. Liu, and Z. Yao
+  </div>
 
-      <div class="selected-pub__links">
-      
-        <a
-          href="https://arxiv.org/abs/2610.07739"
-          target="_blank"
-          rel="noopener"
-          aria-label="BAR arXiv"
-        >
-          <img
-            src="https://img.shields.io/badge/arXiv-b31b1b.svg?logo=arXiv"
-            alt="arXiv"
-          >
-        </a>
-        <a
-          href="https://github.com/ChenC2002/BAR"
-          target="_blank"
-          rel="noopener"
-          aria-label="BAR GitHub repository"
-        >
-          <img
-            src="https://img.shields.io/badge/GitHub-Code-181717?logo=github&logoColor=white"
-            alt="Code"
-          >
-        </a>
+  <div class="selected-pub__venue">
+    <em>NeurIPS 2026 · Poster.</em>
+  </div>
 
-        <a
-          href="https://chenc2002.github.io/BAR/demo/"
-          target="_blank"
-          rel="noopener"
-          aria-label="BAR interactive demo"
-        >
-          <img
-            src="https://img.shields.io/badge/Demo-007EC6"
-            alt="Demo"
-          >
-        </a>
-      </div>
-
-    </div>
-
-  </article>
-
-  <!-- =====================================================
-       ReTA
-       ===================================================== -->
-  <article class="selected-pub selected-pub--reta">
-
-    <div class="selected-pub__media">
-
-      <div class="selected-pub__badge">
-        EMNLP 2026
-      </div>
-
-      <a
-        class="selected-pub__figure"
-        href="{{ '/images/ReTA Poster.png' | relative_url }}"
-        target="_blank"
-        rel="noopener"
-        aria-label="Open full-size ReTA framework image"
+  <div class="selected-pub__links">
+    <a
+      href="https://arxiv.org/abs/2610.07739"
+      target="_blank"
+      rel="noopener"
+      aria-label="BAR arXiv"
+    >
+      <img
+        src="https://img.shields.io/badge/arXiv-b31b1b.svg?logo=arXiv"
+        alt="arXiv"
       >
-        <div class="selected-pub__thumbnail">
-          <img
-            src="{{ '/images/ReTA Poster.png' | relative_url }}"
-            alt="Overview of the ReTA framework"
-          >
-        </div>
-      </a>
+    </a>
+    <a
+      href="https://github.com/ChenC2002/BAR"
+      target="_blank"
+      rel="noopener"
+      aria-label="BAR GitHub repository"
+    >
+      <img
+        src="https://img.shields.io/badge/GitHub-Code-181717?logo=github&logoColor=white"
+        alt="Code"
+      >
+    </a>
+    <a
+      href="https://chenc2002.github.io/BAR/demo/"
+      target="_blank"
+      rel="noopener"
+      aria-label="BAR interactive demo"
+    >
+      <img
+        src="https://img.shields.io/badge/Demo-007EC6"
+        alt="Demo"
+      >
+    </a>
+  </div>
 
+</div>
+
+<div class="selected-pub__media">
+
+  <div class="selected-pub__badge">
+    EMNLP 2026
+  </div>
+
+  <a
+    class="selected-pub__figure"
+    href="{{ '/images/ReTA Poster.png' | relative_url }}"
+    target="_blank"
+    rel="noopener"
+    aria-label="Open full-size ReTA framework image"
+  >
+    <div class="selected-pub__thumbnail">
+      <img
+        src="{{ '/images/ReTA Poster.png' | relative_url }}"
+        alt="Overview of the ReTA framework"
+      >
     </div>
+  </a>
 
-    <div class="selected-pub__content">
+</div>
 
-      <div class="selected-pub__title">
-        Import What You Need: Learning When and How to Augment EHR Graphs with External Knowledge
-      </div>
+<div class="selected-pub__content">
 
-      <div class="selected-pub__authors">
-        <strong>C. Chen</strong>,
-        M. N. Kerdabadi, D. Wang, M. Liu, and Z. Yao
-      </div>
+  <div class="selected-pub__title">
+    Import What You Need: Learning When and How to Augment EHR Graphs with External Knowledge
+  </div>
 
-      <div class="selected-pub__venue">
-        <em>EMNLP 2026 · Main Conference.</em>
-      </div>
+  <div class="selected-pub__authors">
+    <strong>C. Chen</strong>,
+    M. N. Kerdabadi, D. Wang, M. Liu, and Z. Yao
+  </div>
 
-      <div class="selected-pub__links">
+  <div class="selected-pub__venue">
+    <em>EMNLP 2026 · Main Conference.</em>
+  </div>
 
-        <a
-          href="https://arxiv.org/abs/2609.01839"
-          target="_blank"
-          rel="noopener"
-          aria-label="ReTA arXiv"
-        >
-          <img
-            src="https://img.shields.io/badge/arXiv-b31b1b.svg?logo=arXiv"
-            alt="arXiv"
-          >
-        </a>
-        <a
-          href="https://github.com/ChenC2002/ReTA"
-          target="_blank"
-          rel="noopener"
-          aria-label="ReTA GitHub repository"
-        >
-          <img
-            src="https://img.shields.io/badge/GitHub-Code-181717?logo=github&logoColor=white"
-            alt="Code"
-          >
-        </a>
-
-        <a
-          href="https://chenc2002.github.io/ReTA/demo/"
-          target="_blank"
-          rel="noopener"
-          aria-label="ReTA interactive demo"
-        >
-          <img
-            src="https://img.shields.io/badge/Demo-007EC6"
-            alt="Demo"
-          >
-        </a>
-      </div>
-
-    </div>
-
-  </article>
+  <div class="selected-pub__links">
+    <a
+      href="https://arxiv.org/abs/2609.01839"
+      target="_blank"
+      rel="noopener"
+      aria-label="ReTA arXiv"
+    >
+      <img
+        src="https://img.shields.io/badge/arXiv-b31b1b.svg?logo=arXiv"
+        alt="arXiv"
+      >
+    </a>
+    <a
+      href="https://github.com/ChenC2002/ReTA"
+      target="_blank"
+      rel="noopener"
+      aria-label="ReTA GitHub repository"
+    >
+      <img
+        src="https://img.shields.io/badge/GitHub-Code-181717?logo=github&logoColor=white"
+        alt="Code"
+      >
+    </a>
+    <a
+      href="https://chenc2002.github.io/ReTA/demo/"
+      target="_blank"
+      rel="noopener"
+      aria-label="ReTA interactive demo"
+    >
+      <img
+        src="https://img.shields.io/badge/Demo-007EC6"
+        alt="Demo"
+      >
+    </a>
+  </div>
 
 </div>
 
